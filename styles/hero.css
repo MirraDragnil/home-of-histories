@@ -225,3 +225,6 @@
         font-size: 0.9rem;
     }
 }
+
+/* Image-free hero, with optional palette overrides. */
+.hero--abstract { background: radial-gradient(ellipse at 70% 30%, var(--abstract-glow, #30203e), transparent 70%), linear-gradient(135deg, var(--abstract-start, #171322), var(--abstract-mid, #261820), var(--bg)); }

@@ -344,3 +344,10 @@ p.distorted-speech {
     20%, 70%      { opacity: 0.80; }
     40%           { opacity: 0.85; }
 }
+
+/* Void transition: restrained, readable and motion-optional. */
+.markdown .void-empty { color: #a6a0b0; }
+.markdown .void-dark { color: #c0a9dc; letter-spacing: .04em; }
+.markdown .void-word { color: #d3b4ff; font-weight: 700; font-size: 1.5em; letter-spacing: .18em; text-shadow: 0 0 12px #8254bc; animation: void-pulse 5s ease-in-out infinite alternate; }
+@keyframes void-pulse { from { text-shadow: 0 0 8px #8254bc; } to { text-shadow: 0 0 18px #8254bc; } }
+@media (prefers-reduced-motion: reduce) { .markdown .void-word { animation: none; } }
